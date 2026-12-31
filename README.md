@@ -10,7 +10,7 @@ This is a working prototype. You install it manually with Load Unpacked. It is n
 
 ## The problem
 
-The LinkedIn feed is full of generic AI-written posts, engagement bait, and ads. They crowd out the posts worth reading, and there is no built-in way to turn them down.
+The LinkedIn feed is full of generic AI-written posts, engagement bait, and ads. They crowd out the posts worth reading, and LinkedIn gives you few ways to turn them down.
 
 ## How it works
 
